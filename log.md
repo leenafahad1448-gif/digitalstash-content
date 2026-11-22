@@ -42,3 +42,7 @@ Format: date · network · title
 2026-11-22 · pinterest · Cozy Pages for Little Hands
 2026-11-22 · pinterest · A Paper Lantern for the Window
 2026-11-22 · instagram · A Kind Deed Every Day (78 days to Ramadan)
+2026-11-23 · pinterest · Lanterns on Your Wall
+2026-11-23 · pinterest · Two Pages to Start Early
+2026-11-23 · pinterest · 5 Kind Habits for Ramadan
+2026-11-23 · instagram · A Calm Evening Activity (77 days to Ramadan)
