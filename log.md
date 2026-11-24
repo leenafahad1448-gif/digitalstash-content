@@ -50,3 +50,7 @@ Format: date · network · title
 2026-11-24 · pinterest · Little Masjid, Big Calm
 2026-11-24 · pinterest · A Kids' Iftar Corner
 2026-11-24 · instagram · From Blank to Bright (76 days to Ramadan)
+2026-11-25 · pinterest · Good Deeds, Big Hearts
+2026-11-25 · pinterest · Print, Color, Repeat
+2026-11-25 · pinterest · 5 Little Jobs for Kids
+2026-11-25 · instagram · Light Up Each Night (75 days to Ramadan)
