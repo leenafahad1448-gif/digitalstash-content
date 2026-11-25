@@ -54,3 +54,7 @@ Format: date · network · title
 2026-11-25 · pinterest · Print, Color, Repeat
 2026-11-25 · pinterest · 5 Little Jobs for Kids
 2026-11-25 · instagram · Light Up Each Night (75 days to Ramadan)
+2026-11-26 · pinterest · Lanterns Waiting for Color
+2026-11-26 · pinterest · Tick Off Kind Deeds Daily
+2026-11-26 · pinterest · A Little Ramadan Shelf
+2026-11-26 · instagram · A Calm Evening to Color (74 days to Ramadan)
