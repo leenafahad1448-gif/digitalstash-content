@@ -74,3 +74,7 @@ Format: date · network · title
 2026-11-30 · pinterest · Blank Lanterns Start to Glow
 2026-11-30 · pinterest · 3 Calm Habits Before Ramadan
 2026-11-30 · instagram · Start a Kind Deeds Habit (70 days to Ramadan)
+2026-12-01 · pinterest · Colorful Pages for Calm Evenings
+2026-12-01 · pinterest · A Masjid Comes to Life
+2026-12-01 · pinterest · 4 Ways to Share Kindness
+2026-12-01 · instagram · Count Down with Color (69 days to Ramadan)
