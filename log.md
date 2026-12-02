@@ -78,3 +78,7 @@ Format: date · network · title
 2026-12-01 · pinterest · A Masjid Comes to Life
 2026-12-01 · pinterest · 4 Ways to Share Kindness
 2026-12-01 · instagram · Count Down with Color (69 days to Ramadan)
+2026-12-02 · pinterest · Two Pages to Print Tonight
+2026-12-02 · pinterest · Fill Every Little Detail
+2026-12-02 · pinterest · 4 Ideas for a Kids' Ramadan Shelf
+2026-12-02 · instagram · Stars for Kind Deeds (68 days to Ramadan)
