@@ -82,3 +82,7 @@ Format: date · network · title
 2026-12-02 · pinterest · Fill Every Little Detail
 2026-12-02 · pinterest · 4 Ideas for a Kids' Ramadan Shelf
 2026-12-02 · instagram · Stars for Kind Deeds (68 days to Ramadan)
+2026-12-03 · pinterest · Blank Page, Bright Masjid
+2026-12-03 · pinterest · One Lantern Each Night
+2026-12-03 · pinterest · A Calm Coloring Night in 3 Steps
+2026-12-03 · instagram · Count Down and Color (67 days to Ramadan)
