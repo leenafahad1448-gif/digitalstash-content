@@ -86,3 +86,7 @@ Format: date · network · title
 2026-12-03 · pinterest · One Lantern Each Night
 2026-12-03 · pinterest · A Calm Coloring Night in 3 Steps
 2026-12-03 · instagram · Count Down and Color (67 days to Ramadan)
+2026-12-18 · pinterest · Tiny Stars, Big Kindness
+2026-12-18 · pinterest · Two Pages to Begin With
+2026-12-18 · pinterest · 5 Small Ways to Get Ready for Ramadan
+2026-12-18 · instagram · Blank Lanterns, Glowing Soon (52 days to Ramadan)
