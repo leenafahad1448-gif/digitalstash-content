@@ -94,3 +94,7 @@ Format: date · network · title
 2026-12-19 · pinterest · From Plain to Peaceful
 2026-12-19 · pinterest · A Cozy Evening Before Ramadan
 2026-12-19 · instagram · Every Lantern Gets a Color (51 days to Ramadan)
+2026-12-20 · pinterest · A Star for Every Good Deed
+2026-12-20 · pinterest · Blank Lanterns, Bright Nights
+2026-12-20 · pinterest · Little Ways to Include Kids at Iftar
+2026-12-20 · instagram · Stars and Lanterns Ready to Print (50 days to Ramadan)
