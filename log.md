@@ -98,3 +98,7 @@ Format: date · network · title
 2026-12-20 · pinterest · Blank Lanterns, Bright Nights
 2026-12-20 · pinterest · Little Ways to Include Kids at Iftar
 2026-12-20 · instagram · Stars and Lanterns Ready to Print (50 days to Ramadan)
+2026-12-21 · pinterest · A Masjid to Color Slowly
+2026-12-21 · pinterest · Color, Count and Do Good
+2026-12-21 · pinterest · A Cozy Coloring Corner
+2026-12-21 · instagram · Plain Page, Colorful Masjid (49 days to Ramadan)
