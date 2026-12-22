@@ -102,3 +102,7 @@ Format: date · network · title
 2026-12-21 · pinterest · Color, Count and Do Good
 2026-12-21 · pinterest · A Cozy Coloring Corner
 2026-12-21 · instagram · Plain Page, Colorful Masjid (49 days to Ramadan)
+2026-12-22 · pinterest · Little Stars, Big Kindness
+2026-12-22 · pinterest · A Lantern for Every Night
+2026-12-22 · pinterest · Light One Lantern Each Evening
+2026-12-22 · instagram · Two Pages to Start Early (48 days to Ramadan)
