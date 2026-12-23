@@ -106,3 +106,7 @@ Format: date · network · title
 2026-12-22 · pinterest · A Lantern for Every Night
 2026-12-22 · pinterest · Light One Lantern Each Evening
 2026-12-22 · instagram · Two Pages to Start Early (48 days to Ramadan)
+2026-12-23 · pinterest · Quiet Time, One Masjid
+2026-12-23 · pinterest · Color Together Each Evening
+2026-12-23 · pinterest · A Little Helper Basket
+2026-12-23 · instagram · Blank to Beautiful (47 days to Ramadan)
