@@ -118,3 +118,7 @@ Format: date · network · title
 2026-12-25 · pinterest · A Masjid to Color Together
 2026-12-25 · pinterest · 4 Cozy Ways to Welcome Ramadan
 2026-12-25 · instagram · Three Free Pages to Start Early (45 days to Ramadan)
+2026-12-26 · pinterest · Thirty Little Lanterns
+2026-12-26 · pinterest · Plain Masjid, Bright Masjid
+2026-12-26 · pinterest · A Paper Lantern Garland
+2026-12-26 · instagram · Stars to Fill, Masjid to Color (44 days to Ramadan)
