@@ -122,3 +122,7 @@ Format: date · network · title
 2026-12-26 · pinterest · Plain Masjid, Bright Masjid
 2026-12-26 · pinterest · A Paper Lantern Garland
 2026-12-26 · instagram · Stars to Fill, Masjid to Color (44 days to Ramadan)
+2026-12-27 · pinterest · Small Deeds, Big Stars
+2026-12-27 · pinterest · Color, Count, Repeat
+2026-12-27 · pinterest · 4 Kind Things Before Iftar
+2026-12-27 · instagram · Which Lantern Comes First? (43 days to Ramadan)
