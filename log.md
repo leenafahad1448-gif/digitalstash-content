@@ -126,3 +126,7 @@ Format: date · network · title
 2026-12-27 · pinterest · Color, Count, Repeat
 2026-12-27 · pinterest · 4 Kind Things Before Iftar
 2026-12-27 · instagram · Which Lantern Comes First? (43 days to Ramadan)
+2026-12-28 · pinterest · Stars and a Masjid to Fill
+2026-12-28 · pinterest · Slow Down and Color
+2026-12-28 · pinterest · A Cozy Corner for Kids
+2026-12-28 · instagram · Empty Stars, Kind Days (42 days to Ramadan)
