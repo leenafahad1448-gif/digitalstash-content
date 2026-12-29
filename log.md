@@ -130,3 +130,7 @@ Format: date · network · title
 2026-12-28 · pinterest · Slow Down and Color
 2026-12-28 · pinterest · A Cozy Corner for Kids
 2026-12-28 · instagram · Empty Stars, Kind Days (42 days to Ramadan)
+2026-12-29 · pinterest · One Lantern Each Night
+2026-12-29 · pinterest · Colored Pages, Happy Evenings
+2026-12-29 · pinterest · A Kindness Jar for Ramadan
+2026-12-29 · instagram · A Masjid Page to Color (41 days to Ramadan)
