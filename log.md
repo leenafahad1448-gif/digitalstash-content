@@ -134,3 +134,7 @@ Format: date · network · title
 2026-12-29 · pinterest · Colored Pages, Happy Evenings
 2026-12-29 · pinterest · A Kindness Jar for Ramadan
 2026-12-29 · instagram · A Masjid Page to Color (41 days to Ramadan)
+2026-12-30 · pinterest · Count Down With Color
+2026-12-30 · pinterest · Every Deed Gets a Star
+2026-12-30 · pinterest · Easy Ramadan Crafts for Kids
+2026-12-30 · instagram · Quiet Evenings Start Here (40 days to Ramadan)
