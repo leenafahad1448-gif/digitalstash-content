@@ -138,3 +138,7 @@ Format: date · network · title
 2026-12-30 · pinterest · Every Deed Gets a Star
 2026-12-30 · pinterest · Easy Ramadan Crafts for Kids
 2026-12-30 · instagram · Quiet Evenings Start Here (40 days to Ramadan)
+2026-12-31 · pinterest · 30 Lanterns to Color
+2026-12-31 · pinterest · A Masjid Dome to Color
+2026-12-31 · pinterest · A Cozy Reading Nook for Kids
+2026-12-31 · instagram · Kind Deeds, Bright Stars (39 days to Ramadan)
