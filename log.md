@@ -142,3 +142,7 @@ Format: date · network · title
 2026-12-31 · pinterest · A Masjid Dome to Color
 2026-12-31 · pinterest · A Cozy Reading Nook for Kids
 2026-12-31 · instagram · Kind Deeds, Bright Stars (39 days to Ramadan)
+2027-01-01 · pinterest · Color a Lantern Tonight
+2027-01-01 · pinterest · From Blank to Calm
+2027-01-01 · pinterest · A Moon and Star Window
+2027-01-01 · instagram · A Gentle Start to the Month (38 days to Ramadan)
