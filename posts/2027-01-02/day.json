@@ -1,0 +1,63 @@
+{
+"items": [
+{
+"file": "pin-1",
+"template": "mockup",
+"size": "pin",
+"pages": [
+"deeds-colored"
+],
+"tag": "KIND DEEDS",
+"title": [
+"Stars for Every",
+"Kind Deed"
+],
+"footer": "Little Lanterns · ages 4–10"
+},
+{
+"file": "pin-2",
+"template": "beforeafter",
+"size": "pin",
+"page": "countdown",
+"tag": "EID COUNTDOWN",
+"title": [
+"Thirty Lanterns,",
+"One by One"
+],
+"caption": "Color a new lantern each night.",
+"footer": "Little Lanterns · ages 4–10"
+},
+{
+"file": "pin-3",
+"template": "list",
+"size": "pin",
+"tag": "EVENING IDEAS",
+"title": [
+"4 Calm Ideas",
+"for Dusk"
+],
+"items": [
+"Set out a small prayer mat",
+"Draw a moon and a star",
+"Tell a kind story together",
+"Light a soft lamp at dusk"
+],
+"footer": "Little Lanterns · ages 4–10"
+},
+{
+"file": "ig-1",
+"template": "mockup",
+"size": "ig",
+"pages": [
+"coloring-colored",
+"deeds"
+],
+"tag": "37 DAYS TO RAMADAN",
+"title": [
+"Color the Masjid,",
+"Fill the Stars"
+],
+"footer": "Comment LANTERN for 3 free pages"
+}
+]
+}
